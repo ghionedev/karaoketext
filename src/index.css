@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* OpenDyslexic Web Font Fallback Integration */
+@font-face {
+  font-family: 'OpenDyslexic';
+  src: url('https://cdn.jsdelivr.net/npm/open-dyslexic@1.0.3/fonts/OpenDyslexic-Regular.otf') format('opentype'),
+       url('https://raw.githubusercontent.com/antijingoist/open-dyslexic/master/compiled/OpenDyslexic-Regular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'OpenDyslexic';
+  src: url('https://cdn.jsdelivr.net/npm/open-dyslexic@1.0.3/fonts/OpenDyslexic-Bold.otf') format('opentype'),
+       url('https://raw.githubusercontent.com/antijingoist/open-dyslexic/master/compiled/OpenDyslexic-Bold.otf') format('opentype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* WCAG 2.1 AA Visible Focus Rings */
+*:focus-visible {
+  outline: 3px solid #F59E0B !important; /* Amber-500 high-visibility outline */
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 5px rgba(0, 0, 0, 0.8) !important;
+}
+
+/* Specific Focus ring for High Contrast mode */
+.theme-highcontrast *:focus-visible {
+  outline: 4px solid #00FFFF !important; /* Cyan contrast outline */
+  outline-offset: 4px !important;
+  box-shadow: 0 0 0 6px #000000 !important;
+}
+
+/* Custom Smooth Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.6);
+  border-radius: 6px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 158, 11, 0.8);
+}
+
+/* Utility classes for theme backgrounds & text */
+.theme-light {
+  background-color: #F8FAFC;
+  color: #0F172A;
+}
+
+.theme-dark {
+  background-color: #0F172A;
+  color: #F8FAFC;
+}
+
+.theme-sepia {
+  background-color: #F4ECD8;
+  color: #30231D;
+}
+
+.theme-mint {
+  background-color: #E8F5E9;
+  color: #1B3B2B;
+}
+
+.theme-highcontrast {
+  background-color: #000000;
+  color: #FFFF00;
+}
